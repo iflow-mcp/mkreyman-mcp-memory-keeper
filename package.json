@@ -1,10 +1,10 @@
 {
-  "name": "mcp-memory-keeper",
+  "name": "@iflow-mcp/mkreyman-mcp-memory-keeper",
   "version": "0.12.0",
   "description": "MCP server for persistent context management in AI coding assistants",
   "main": "dist/index.js",
   "bin": {
-    "mcp-memory-keeper": "./bin/mcp-memory-keeper"
+    "iflow-mcp-mkreyman-mcp-memory-keeper": "./bin/mcp-memory-keeper"
   },
   "scripts": {
     "build": "tsc",
